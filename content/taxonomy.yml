@@ -10,6 +10,8 @@ facets:
       - 倫理學
       - 宗教哲學
       - 科學哲學
+      - 性別研究
+      - 社會學
   - key: person
     label: 人物
     tags:
@@ -25,6 +27,10 @@ facets:
       - 休謨
       - 諾齊克
       - 托爾斯泰
+      - 沈伯洋
+      - 鄧惠文
+      - 李屏瑤
+      - 阿迪契
   - key: series
     label: 系列
     tags:
