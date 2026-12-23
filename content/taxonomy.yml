@@ -12,6 +12,7 @@ facets:
       - 科學哲學
       - 性別研究
       - 社會學
+      - 語言學
   - key: person
     label: 人物
     tags:
@@ -32,6 +33,9 @@ facets:
       - 鄧惠文
       - 李屏瑤
       - 阿迪契
+      - Lera Boroditsky
+      - 萬宗綸
+      - 吳曉樂
   - key: series
     label: 系列
     tags:
